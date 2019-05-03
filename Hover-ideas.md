@@ -13,10 +13,10 @@ _member function_
 
 This is where we'd put a documentation comment, if we had one!
 
-**Returns**: `std::string`
-
 **Parameters**:
   - `Ctx`: `clang::ASTContext &`
+
+**Returns**: `std::string`
 
 ```
 namespace clang::clangd {
