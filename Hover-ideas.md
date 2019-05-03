@@ -13,12 +13,14 @@ _member function_
 
 This is where we'd put a documentation comment, if we had one!
 
+**Returns**: `std::string`
+
 **Parameters**:
   - `Ctx`: `clang::ASTContext &`
 
 ```
 namespace clang::clangd {
-void SymbolCollector::initialize(ASTContext &Ctx) override;
+std::string SymbolCollector::initialize(ASTContext &Ctx) override;
 }
 ```
 ***
