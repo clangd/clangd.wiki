@@ -14,7 +14,7 @@ _member function_
 This is where we'd put a documentation comment, if we had one!
 
 **Parameters**:
-  - `Ctx`: `ASTContext &`
+  - `Ctx`: `clang::ASTContext &`
 
 ```
 namespace clang::clangd {
