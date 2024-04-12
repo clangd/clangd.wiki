@@ -23,3 +23,4 @@ Checklist of tasks to do for every LLVM release.
         * In "Release description", put e.g. `Stable clangd 18.1.3 release.`
         * Click "Run workflow"
         * Wait for the builds to run. The release should be created automatically and the release packages attached to it once the build complete.
+ * Mark the release as a stable release by unchecking the "pre-release" checkbox.
