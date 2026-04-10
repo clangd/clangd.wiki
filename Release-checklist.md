@@ -7,8 +7,9 @@ Checklist of tasks to do for every LLVM release.
      * File an issue at https://github.com/SchemaStore/schemastore/issues to track updating the JSON schema for the config file ([example issue for clangd 17](https://github.com/SchemaStore/schemastore/issues/3725))
    * Likewise for any notable new features
  * Contribute release notes to the LLVM website
-    * example: [clangd 15 release notes](https://releases.llvm.org/15.0.0/tools/clang/tools/extra/docs/ReleaseNotes.html#improvements-to-clangd)
-    * (note: release notes for clangd 16 and 17 are missing, these were overlooked)
+    * example: [clangd 22 release notes](https://releases.llvm.org/22.1.0/tools/clang/tools/extra/docs/ReleaseNotes.html#improvements-to-clangd)
+ * Update the list of fast clang-tidy checks ([example](https://github.com/llvm/llvm-project/pull/191096))
+   * Backport the updates to the release branch
 
 ## Once the LLVM release is out
 
